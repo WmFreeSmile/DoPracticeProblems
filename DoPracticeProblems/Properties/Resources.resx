@@ -1,0 +1,138 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Icon_A" xml:space="preserve">
+    <value>&lt;svg viewBox="0 0 1024 1024"&gt;&lt;path d="M518.399998 0.000256a73.599982 73.599982 0 0 1 67.942383 45.017589L861.695913 701.772881c0.448 1.024 0.8832 2.047999 1.279999 3.071999l91.340777 217.855945c15.628796 37.299191-2.099199 80.12798-39.62879 95.654376-37.503991 15.539196-80.60158-2.099199-96.243176-39.38559l-73.126381-174.412756H291.481655l-73.126382 174.412756c-15.628796 37.286391-58.726385 54.911986-96.255976 39.38559-37.503991-15.539196-55.257586-58.367985-39.61599-95.641576l91.340778-217.855945c0.4096-1.0496 0.832-2.073599 1.279999-3.071999l275.366331-656.767836A73.599982 73.599982 0 0 1 518.399998 0.000256zM352.80644 658.278491h331.187117L518.399998 263.29619 352.80644 658.278491z"&gt;&lt;/path&gt;&lt;/svg&gt;</value>
+  </data>
+  <data name="Icon_B" xml:space="preserve">
+    <value>&lt;svg viewBox="0 0 1024 1024"&gt;&lt;path d="M591.36 0C752.5376 0 883.2 130.9824 883.2 292.5696A292.1728 292.1728 0 0 1 784.3968 512 292.1728 292.1728 0 0 1 883.2 731.4304C883.2 893.0176 752.5376 1024 591.36 1024H226.56a72.8704 72.8704 0 0 1-51.584-21.4272 73.2288 73.2288 0 0 1-21.376-51.712V73.1392C153.6 32.7424 186.2656 0 226.56 0h364.8z m0 585.1392H299.52v292.5696h291.84c80.5888 0 145.92-65.4848 145.92-146.2784 0-80.7936-65.3312-146.2912-145.92-146.2912z m0-438.848H299.52v292.5696h291.84c80.5888 0 145.92-65.4976 145.92-146.2912S671.9488 146.304 591.36 146.304z"&gt;&lt;/path&gt;&lt;/svg&gt;</value>
+  </data>
+  <data name="Icon_C" xml:space="preserve">
+    <value>&lt;svg viewBox="0 0 1024 1024"&gt;&lt;path d="M835.070546 253.405068a366.103953 366.103953 0 0 0-563.018266 55.42375 365.566355 365.566355 0 0 0 0 406.346972 365.886354 365.886354 0 0 0 164.223261 134.706594 366.142352 366.142352 0 0 0 398.782205-79.282844 73.215671 73.215671 0 0 1 103.500334 0 73.113271 73.113271 0 0 1 0 103.436335 512.612093 512.612093 0 0 1-558.307887 110.9755 512.253695 512.253695 0 0 1-229.912566-188.555951 511.792897 511.792897 0 0 1 0-568.90624A512.253695 512.253695 0 0 1 380.250193 38.980433a512.612093 512.612093 0 0 1 558.307887 110.9755 73.113271 73.113271 0 0 1 0 103.449135 73.215671 73.215671 0 0 1-103.500334 0z"&gt;&lt;/path&gt;&lt;/svg&gt;</value>
+  </data>
+  <data name="Icon_D" xml:space="preserve">
+    <value>&lt;svg viewBox="0 0 1024 1024"&gt;&lt;path d="M76.8 73.1392C76.8 32.7424 109.7472 0 150.4 0h294.4C729.344 0 960 229.2352 960 512S729.344 1024 444.8 1024h-294.4C109.7472 1024 76.8 991.2576 76.8 950.8608V73.1392z m147.2 73.152V877.696h220.8C648.0384 877.7088 812.8 713.984 812.8 512c0-201.984-164.7616-365.7088-368-365.7088H224z"&gt;&lt;/path&gt;&lt;/svg&gt;</value>
+  </data>
+  <data name="Icon_False" xml:space="preserve">
+    <value>&lt;svg viewBox="0 0 1024 1024"&gt;&lt;path d="M842.947458 778.116917 576.847937 512.013303 842.946434 245.883083c8.67559-8.674567 13.447267-20.208251 13.43908-32.477692-0.008186-12.232602-4.7727-23.715121-13.414521-32.332383-8.655124-8.677637-20.149922-13.450337-32.384571-13.4575-12.286838 0-23.808242 4.771677-32.474622 13.434987L512.019443 447.143876 245.88206 181.050496c-8.66331-8.66331-20.175505-13.434987-32.416294-13.434987-12.239765 0-23.75196 4.770653-32.414247 13.43294-8.66024 8.636704-13.428847 20.12434-13.437034 32.356942-0.008186 12.269441 4.76349 23.803125 13.437034 32.476669l266.135336 266.13022L181.050496 778.11794c-8.664334 8.66331-13.43601 20.173458-13.43601 32.41527 0 12.239765 4.7727 23.752983 13.437034 32.417317 8.662287 8.66331 20.173458 13.43294 32.413224 13.43294 12.240789 0 23.754007-4.770653 32.416294-13.43294l266.134313-266.100544 266.101567 266.100544c8.66331 8.66331 20.185738 13.43294 32.4429 13.43294 12.265348-0.008186 23.74889-4.771677 32.369222-13.412474C860.81643 825.081555 860.821547 795.991006 842.947458 778.116917z"&gt;&lt;/path&gt;&lt;/svg&gt;</value>
+  </data>
+  <data name="Icon_True" xml:space="preserve">
+    <value>&lt;svg viewBox="0 0 1024 1024"&gt;&lt;path d="M416.832 798.08C400.64 798.08 384.512 791.872 372.16 779.52L119.424 525.76C94.784 500.992 94.784 460.8 119.424 436.032 144.128 411.264 184.128 411.264 208.768 436.032L416.832 644.928 814.4 245.76C839.04 220.928 879.04 220.928 903.744 245.76 928.384 270.528 928.384 310.656 903.744 335.424L461.504 779.52C449.152 791.872 432.96 798.08 416.832 798.08Z"&gt;&lt;/path&gt;&lt;/svg&gt;</value>
+  </data>
+</root>
